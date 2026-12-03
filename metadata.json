@@ -1,0 +1,8 @@
+{
+  "name": "FISCACONTA•v3.0.0",
+  "description": "FISCACONTA•v3.0.0 — Plataforma Fiscal y Contable SaaS de Sanchez Consulting and Projections S.A.S. de C.V. (CFDI 4.0, Pagos 2.0, SAT, NIF, e.Firma y Licenciamiento).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

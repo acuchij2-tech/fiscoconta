@@ -1,0 +1,34 @@
+{
+  "id": "/",
+  "name": "FISCACONTA•v3.0.0 — Sanchez Consulting and Projections",
+  "short_name": "FISCACONTA•v3.0.0",
+  "description": "Plataforma empresarial multicliente NIF, CFDI 4.0, Pagos 2.0, descarga masiva SAT, cálculo fiscal anual y e.firma.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0A192F",
+  "background_color": "#0A192F",
+  "lang": "es-MX",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
